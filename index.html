@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d36">
+  <title>VerifFacture — Comprendre vos obligations de facturation électronique</title>
+  <meta name="description" content="Un diagnostic pédagogique et gratuit pour comprendre vos obligations de facturation électronique, le calendrier 2026–2027 et les prochaines étapes pour votre entreprise.">
+  <meta property="og:title" content="VerifFacture — Votre diagnostic facturation électronique">
+  <meta property="og:description" content="Comprenez vos échéances, vos obligations et les étapes pour préparer votre entreprise.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <style>
+    :root{--ink:#13213b;--muted:#66748b;--navy:#101d36;--blue:#4169f5;--cyan:#73d7e8;--paper:#f5f7fb;--line:#e4e9f2;--white:#fff;--green:#13845b;--amber:#9a5a08;--shadow:0 18px 55px rgba(22,39,75,.09);--radius:22px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+    a{color:inherit}button,select{font:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--navy);color:#dbe5ff;font-size:.86rem}.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding:9px 0}.topbar a{color:#fff;text-decoration:none}
+    header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;backdrop-filter:blur(14px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:850;font-size:1.24rem;letter-spacing:-.05em}.brandmark{width:37px;height:37px;border-radius:12px;background:linear-gradient(145deg,var(--blue),#2339a8);display:grid;place-items:center;color:#fff;box-shadow:0 7px 18px #4169f544}.brandmark svg{width:22px}.brand span span{color:var(--blue)}.navlinks{display:flex;gap:26px;align-items:center;font-size:.92rem;font-weight:650}.navlinks a{text-decoration:none;color:#53617a}.navlinks a:hover{color:var(--blue)}.navcta,.btn{border:0;border-radius:12px;background:var(--blue);color:#fff;text-decoration:none;padding:12px 18px;font-weight:750;display:inline-flex;align-items:center;justify-content:center;gap:9px;cursor:pointer;transition:.2s}.navcta:hover,.btn:hover{background:#2e50db;transform:translateY(-1px)}
+    .hero{background:radial-gradient(ellipse at 82% 18%,#3157c966,transparent 30%),radial-gradient(ellipse at 12% 90%,#42bfd522,transparent 32%),linear-gradient(120deg,#101d36,#172b50 65%,#1d3970);color:#fff;overflow:hidden;position:relative}.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:46px 46px;mask-image:linear-gradient(90deg,transparent,#000)}.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:50px;padding:78px 0 84px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#b9dfff;font-size:.78rem;text-transform:uppercase;letter-spacing:.13em;font-weight:800}.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #73d7e822}.hero h1{font-size:clamp(2.5rem,5.5vw,4.35rem);line-height:1.04;letter-spacing:-.065em;margin:19px 0 20px;max-width:680px}.hero h1 em{font-style:normal;color:#83e3f0}.hero-copy{font-size:1.1rem;color:#c5d2e8;max-width:600px;margin:0 0 29px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.btn-light{background:#fff;color:var(--navy)}.btn-light:hover{background:#eaf0ff}.hero-note{margin-top:17px;font-size:.82rem;color:#aabbd6}
+    .hero-panel{background:#fff;color:var(--ink);border:1px solid #ffffff55;border-radius:24px;padding:25px;box-shadow:0 30px 80px #06132d66;transform:rotate(1.3deg)}.panel-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.panel-label{font-size:.77rem;font-weight:800;color:#71809a;text-transform:uppercase;letter-spacing:.08em}.live{font-size:.72rem;color:var(--green);font-weight:800;background:#e8f7f0;padding:6px 9px;border-radius:99px}.panel-title{font-size:1.25rem;font-weight:850;letter-spacing:-.04em;margin-bottom:16px}.mini-step{display:flex;gap:13px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.mini-icon{width:36px;height:36px;border-radius:11px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font-weight:900}.mini-step b{display:block;font-size:.9rem}.mini-step small{color:var(--muted);font-size:.78rem}.panel-foot{border-radius:13px;background:#f2f6ff;padding:13px;margin-top:12px;font-size:.8rem;color:#435575}
+    .trustline{background:#fff;border-bottom:1px solid var(--line)}.trustgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0}.trustitem{display:flex;align-items:center;justify-content:center;gap:10px;color:#52617a;font-size:.86rem;font-weight:700}.trustitem strong{color:var(--blue);font-size:1.2rem}
+    section.content{padding:76px 0}.section-kicker{color:var(--blue);font-size:.76rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}.section-heading{font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.1;letter-spacing:-.055em;margin:10px 0 13px}.section-intro{max-width:700px;color:var(--muted);margin:0 0 30px}.diagnostic-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:24px;align-items:start}.side-card,.main-card,.info-card,.partner-card,.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.side-card{padding:26px;background:linear-gradient(160deg,#142544,#1b3768);color:#fff;position:sticky;top:100px}.side-card h3{font-size:1.22rem;line-height:1.2;margin:13px 0}.side-card p{color:#bdcbe2;font-size:.9rem}.side-list{list-style:none;padding:0;margin:20px 0 0}.side-list li{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-top:1px solid #ffffff20;color:#e3eaf7;font-size:.85rem}.checkdot{color:#80e1e9;font-weight:900}.main-card{padding:30px}.form-top{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:22px}.form-top h3{font-size:1.3rem;letter-spacing:-.04em;margin:0}.step-label{color:var(--blue);font-weight:800;font-size:.78rem;background:#edf2ff;border-radius:99px;padding:7px 11px}.progress{height:5px;background:#edf0f6;border-radius:99px;margin-bottom:24px;overflow:hidden}.progress span{display:block;width:100%;height:100%;background:linear-gradient(90deg,var(--blue),#72d7e7);border-radius:99px}
+    .fields{display:grid;grid-template-columns:1fr 1fr;gap:19px}.field.full{grid-column:1/-1}.field label{display:block;font-size:.88rem;font-weight:780;margin-bottom:7px}.field small{display:block;color:var(--muted);font-size:.76rem;margin-top:6px}.field select{width:100%;border:1px solid #dce3ee;border-radius:11px;background:#fff;padding:13px 14px;color:var(--ink);outline:none}.field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #4169f51a}.form-actions{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:25px}.privacy-note{color:#78859a;font-size:.76rem;max-width:300px}.btn{padding:14px 20px}.btn svg{width:17px}.results{display:none;margin-top:24px;scroll-margin-top:100px}.result-hero{background:linear-gradient(120deg,#142544,#203f7a);color:#fff;padding:27px;border-radius:18px;margin-bottom:18px}.result-hero .section-kicker{color:#9edce9}.result-hero h3{font-size:1.55rem;letter-spacing:-.04em;margin:8px 0}.result-hero p{color:#c6d4ea;margin:0;max-width:760px}.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}.result-box{border:1px solid var(--line);border-radius:15px;padding:19px;background:#fff}.result-box .label{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);font-weight:850}.result-box .date{font-size:1.22rem;font-weight:900;letter-spacing:-.04em;margin:6px 0}.result-box p{font-size:.86rem;color:var(--muted);margin:0}.result-box.highlight{background:#edf3ff;border-color:#d6e1ff}.result-box.green{background:#edf8f3;border-color:#d3eee0}.notice{padding:16px 18px;border-radius:13px;background:#fff7e9;border:1px solid #f4dfb9;color:#765016;font-size:.86rem;margin:16px 0}.result-subtitle{font-size:1.13rem;letter-spacing:-.03em;margin:23px 0 10px}.task-list{list-style:none;padding:0;margin:0}.task-list li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:flex-start;font-size:.88rem}.task-list li:last-child{border-bottom:0}.task-list input{width:18px;height:18px;margin-top:3px;accent-color:var(--blue);flex:0 0 auto}.task-list label{cursor:pointer}.task-list input:checked+label{text-decoration:line-through;color:#8994a6}.completion{font-size:.78rem;color:var(--muted);margin-top:12px}.sources{font-size:.78rem;color:var(--muted);line-height:1.7}.sources a{color:var(--blue);font-weight:700}
+    .timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px}.timeline-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px;position:relative;overflow:hidden}.timeline-card:before{content:"";position:absolute;top:0;left:0;width:5px;height:100%;background:var(--blue)}.timeline-date{font-size:1.55rem;font-weight:900;letter-spacing:-.05em}.timeline-card h3{margin:5px 0 7px;font-size:1rem}.timeline-card p{color:var(--muted);font-size:.88rem;margin:0}.tag{display:inline-block;font-size:.7rem;font-weight:850;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);background:#edf2ff;border-radius:99px;padding:5px 9px;margin-bottom:12px}
+    .partners{background:#eef2f9}.partners-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}.partner-card{padding:20px;box-shadow:none}.partner-logo{width:43px;height:43px;border-radius:13px;background:#edf2ff;color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:1.05rem;margin-bottom:14px}.partner-card h3{font-size:1.04rem;margin:0 0 5px}.partner-card p{font-size:.82rem;color:var(--muted);min-height:64px;margin:0 0 15px}.partner-card a{display:block;text-align:center;border:1px solid #dce4f2;border-radius:10px;padding:9px;text-decoration:none;font-size:.8rem;font-weight:800;color:#66748b;background:#f8faff}.partner-card a[aria-disabled=true]{cursor:default}.affiliate-note{margin-top:16px;font-size:.78rem;color:#66748b}
+    .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.faq-item{box-shadow:none;padding:0;overflow:hidden}.faq-item summary{padding:18px 20px;font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary:after{content:"+";font-size:1.2rem;color:var(--blue)}.faq-item[open] summary:after{content:"−"}.faq-item p{padding:0 20px 18px;margin:0;color:var(--muted);font-size:.88rem}
+    .bottom-cta{background:linear-gradient(110deg,#142544,#23468a);color:#fff;border-radius:24px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px}.bottom-cta h2{font-size:1.7rem;line-height:1.1;letter-spacing:-.05em;margin:0 0 8px}.bottom-cta p{color:#c4d2e9;margin:0;font-size:.9rem}.bottom-cta .btn{background:#fff;color:var(--navy);white-space:nowrap}
+    footer{background:#0d1830;color:#aebbd1;padding:44px 0 25px}.footer-top{display:flex;justify-content:space-between;gap:30px;padding-bottom:26px;border-bottom:1px solid #ffffff1a}.footer-brand{color:#fff;font-size:1.15rem;font-weight:850}.footer-brand span{color:#7c9aff}.footer-top p{max-width:520px;font-size:.83rem;margin:8px 0 0}.footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:.82rem}.footer-links a{color:#d7e0f0}.footer-bottom{display:flex;justify-content:space-between;gap:15px;padding-top:20px;font-size:.75rem}
+    @media(max-width:850px){.hero-inner{grid-template-columns:1fr;gap:35px;padding:60px 0}.hero-panel{max-width:480px;transform:none}.diagnostic-layout{grid-template-columns:1fr}.side-card{position:static}.partners-grid{grid-template-columns:repeat(2,1fr)}.navlinks{gap:14px}.navlinks a:not(.navcta){display:none}}
+    @media(max-width:600px){.wrap{width:min(100% - 28px,1120px)}.topbar .wrap{font-size:.72rem}.topbar .wrap span:last-child{display:none}.nav{height:66px}.navcta{padding:10px 12px;font-size:.8rem}.brand{font-size:1.1rem}.hero-inner{padding:48px 0 55px}.hero h1{font-size:2.55rem}.hero-copy{font-size:1rem}.hero-actions .btn{width:100%}.trustgrid{grid-template-columns:1fr;gap:10px;padding:16px 0}.trustitem{justify-content:flex-start}.content{padding:55px 0!important}.main-card{padding:20px}.fields,.result-grid,.timeline,.faq-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.form-actions{align-items:stretch;flex-direction:column}.privacy-note{max-width:none}.form-actions .btn{width:100%}.partners-grid{grid-template-columns:1fr}.partner-card p{min-height:0}.bottom-cta{padding:25px;align-items:flex-start;flex-direction:column}.bottom-cta .btn{width:100%}.footer-top,.footer-bottom{flex-direction:column}.footer-links{gap:14px}.side-card{padding:22px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>Un outil indépendant pour les entreprises françaises</span><span>Information réglementaire · Mise à jour : décembre 2026</span></div></div>
+  <header><nav class="wrap nav" aria-label="Navigation principale">
+    <a class="brand" href="#" aria-label="VerifFacture accueil"><span class="brandmark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.8h7l4 4V20a1.8 1.8 0 0 1-1.8 1.8H7A1.8 1.8 0 0 1 5.2 20V5.6A1.8 1.8 0 0 1 7 3.8Z"/><path d="M14 4v4h4M8.5 13l2.2 2.2 4.8-4.8"/></svg></span><span>Verif<span>Facture</span></span></a>
+    <div class="navlinks"><a href="#calendrier">Le calendrier</a><a href="#partenaires">Les solutions</a><a href="#faq">FAQ</a><a class="navcta" href="#diagnostic">Faire mon diagnostic <span aria-hidden="true">→</span></a></div>
+  </nav></header>
+  <main>
+    <section class="hero"><div class="wrap hero-inner">
+      <div><div class="eyebrow"><i></i> Facturation électronique · France</div>
+        <h1>La réforme avance.<br><em>Votre entreprise aussi.</em></h1>
+        <p class="hero-copy">Comprenez simplement ce qui change pour votre activité, vos échéances et les démarches à prévoir. Un diagnostic pédagogique, gratuit et sans inscription.</p>
+        <div class="hero-actions"><a class="btn btn-light" href="#diagnostic">Lancer mon diagnostic <span aria-hidden="true">→</span></a><a class="btn" href="#calendrier" style="background:#ffffff18;border:1px solid #ffffff44">Comprendre le calendrier</a></div>
+        <p class="hero-note">Environ 1 minute · Aucune donnée envoyée · Résultat immédiat</p>
+      </div>
+      <aside class="hero-panel" aria-label="Aperçu du diagnostic">
+        <div class="panel-head"><span class="panel-label">Votre feuille de route</span><span class="live">● Simple & gratuit</span></div>
+        <div class="panel-title">Les points essentiels, dans le bon ordre.</div>
+        <div class="mini-step"><span class="mini-icon">01</span><div><b>Votre situation</b><small>Statut, taille, TVA et clientèle</small></div></div>
+        <div class="mini-step"><span class="mini-icon">02</span><div><b>Vos échéances</b><small>Réception, émission et e-reporting</small></div></div>
+        <div class="mini-step"><span class="mini-icon">03</span><div><b>Vos prochaines actions</b><small>Une checklist adaptée à votre profil</small></div></div>
+        <div class="panel-foot">Un résultat indicatif fondé sur les informations officielles disponibles. Il ne remplace pas un conseil professionnel.</div>
+      </aside>
+    </div></section>
+    <div class="trustline"><div class="wrap trustgrid"><div class="trustitem"><strong>✓</strong> Basé sur les sources officielles</div><div class="trustitem"><strong>⚡</strong> Résultat immédiat, sans compte</div><div class="trustitem"><strong>⌁</strong> Vos réponses restent dans votre navigateur</div></div></div>
+
+    <section class="content" id="diagnostic"><div class="wrap">
+      <div class="section-kicker">Votre situation en quelques clics</div>
+      <h2 class="section-heading">Faites le point sur vos obligations</h2>
+      <p class="section-intro">La forme juridique ne suffit pas à déterminer votre échéance : le calendrier dépend notamment de la catégorie de taille de l'entreprise. Répondez aux questions ci-dessous pour obtenir un premier repère.</p>
+      <div class="diagnostic-layout">
+        <aside class="side-card"><div class="eyebrow"><i></i> Diagnostic personnalisé</div><h3>Pas besoin d'être expert pour commencer.</h3><p>Le questionnaire vous aide à distinguer les règles de réception, d'émission et de transmission des données.</p><ul class="side-list"><li><span class="checkdot">✓</span><span>Calendrier légal selon la taille de l'entreprise</span></li><li><span class="checkdot">✓</span><span>Différence entre B2B, B2C et e-reporting</span></li><li><span class="checkdot">✓</span><span>Checklist pratique pour avancer étape par étape</span></li></ul></aside>
+        <div class="main-card">
+          <div class="form-top"><h3>Parlez-nous de votre entreprise</h3><span class="step-label">4 questions</span></div><div class="progress"><span></span></div>
+          <form id="diagnosticForm">
+            <div class="fields">
+              <div class="field"><label for="forme">Votre forme juridique</label><select id="forme" required><option value="micro">Micro-entreprise</option><option value="ei">Entreprise individuelle (EI)</option><option value="eurl">EURL / SARL</option><option value="sasu">SASU / SAS</option><option value="autre">Autre forme</option></select><small>Cette information aide à contextualiser le résultat.</small></div>
+              <div class="field"><label for="taille">Quelle est la taille de votre entreprise ?</label><select id="taille" required><option value="micro">Micro-entreprise / TPE</option><option value="pme">PME</option><option value="eti">Entreprise de taille intermédiaire (ETI)</option><option value="ge">Grande entreprise</option><option value="unknown">Je ne sais pas</option></select><small>En cas de doute, vérifiez la définition officielle des catégories.</small></div>
+              <div class="field"><label for="tva">Votre régime de TVA</label><select id="tva" required><option value="franchise">Franchise en base de TVA</option><option value="redevable">Je facture la TVA</option><option value="unknown">Je ne sais pas</option></select><small>La franchise en base ne dispense pas automatiquement de la réforme.</small></div>
+              <div class="field"><label for="clients">À qui vendez-vous principalement ?</label><select id="clients" required><option value="b2b">Aux professionnels (B2B)</option><option value="b2c">Aux particuliers (B2C)</option><option value="mixte">Aux professionnels et aux particuliers</option><option value="public">À des organismes publics</option></select><small>Les opérations B2C et internationales peuvent relever de l'e-reporting.</small></div>
+              <div class="field full"><label for="volume">Combien de factures émettez-vous environ chaque mois ?</label><select id="volume" required><option value="low">Moins de 10</option><option value="medium">Entre 10 et 50</option><option value="high">Plus de 50</option><option value="na">Je n'émets pas de factures régulièrement</option></select></div>
+            </div>
+            <div class="form-actions"><span class="privacy-note">Aucune inscription. Vos réponses ne sont ni enregistrées sur un serveur ni transmises à un tiers.</span><button class="btn" type="submit">Voir mon diagnostic <span aria-hidden="true">→</span></button></div>
+          </form>
+          <div id="results" class="results" aria-live="polite">
+            <div class="result-hero"><div class="section-kicker">Votre première feuille de route</div><h3 id="resultTitle">Votre calendrier</h3><p id="resultIntro"></p></div>
+            <div class="result-grid"><div class="result-box highlight"><div class="label">Réception des factures électroniques</div><div class="date">Depuis le 1er septembre 2026</div><p>Toutes les entreprises concernées doivent pouvoir recevoir les factures électroniques via une plateforme agréée.</p></div><div class="result-box green"><div class="label">Émission des factures B2B</div><div class="date" id="emissionDate">1er septembre 2027</div><p id="emissionText">Échéance d'émission selon la catégorie de taille de l'entreprise.</p></div></div>
+            <div id="resultNotice" class="notice"></div>
+            <h4 class="result-subtitle">Ce que cela signifie pour votre activité</h4><ul class="task-list" id="resultTasks"></ul><div class="completion" id="completion">0 action cochée sur 0</div>
+            <h4 class="result-subtitle">Les prochaines étapes</h4><ul class="task-list">
+              <li><input type="checkbox" id="taskA"><label for="taskA">Vérifier si votre logiciel actuel est compatible avec la réforme ou s'il peut se connecter à une plateforme agréée.</label></li>
+              <li><input type="checkbox" id="taskB"><label for="taskB">Choisir une plateforme agréée pour recevoir vos factures et vérifier qu'elle couvre vos besoins d'émission.</label></li>
+              <li><input type="checkbox" id="taskC"><label for="taskC">Faire le point sur vos factures, vos données clients et vos processus d'archivage.</label></li>
+            </ul>
+            <h4 class="result-subtitle">Sources officielles pour aller plus loin</h4><p class="sources">Consultez la <a href="https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees" target="_blank" rel="noopener noreferrer">liste officielle des plateformes agréées</a>, la <a href="https://www.impots.gouv.fr/professionnel/la-facturation-electronique" target="_blank" rel="noopener noreferrer">documentation de la DGFiP</a> et le <a href="https://entreprendre.service-public.gouv.fr/vosdroits/F39785" target="_blank" rel="noopener noreferrer">guide Service-Public</a>.</p>
+          </div>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="content" id="calendrier" style="background:#fff"><div class="wrap">
+      <div class="section-kicker">Les grandes échéances</div><h2 class="section-heading">Deux dates à retenir</h2><p class="section-intro">Le calendrier officiel distingue l'obligation de réception de celle d'émission. Pour les micro-entreprises et les PME, ces deux obligations ne commencent pas à la même date.</p>
+      <div class="timeline"><article class="timeline-card"><span class="tag">Toutes les entreprises</span><div class="timeline-date">1er septembre 2026</div><h3>Être en mesure de recevoir</h3><p>Toutes les entreprises doivent pouvoir recevoir les factures électroniques de leurs fournisseurs par l'intermédiaire d'une plateforme agréée.</p></article><article class="timeline-card"><span class="tag">Micro-entreprises et PME</span><div class="timeline-date">1er septembre 2027</div><h3>Émettre les factures B2B électroniques</h3><p>Les micro-entreprises et PME doivent être en capacité d'émettre leurs factures électroniques à destination des professionnels établis en France.</p></article></div>
+      <div class="notice" style="margin-top:18px">Les grandes entreprises et ETI ont une échéance d'émission au 1er septembre 2026. Les obligations d'e-reporting suivent également un calendrier progressif. Les opérations avec les particuliers, les opérations internationales et certains flux spécifiques obéissent à des règles distinctes.</div>
+    </div></section>
+
+    <section class="content partners" id="partenaires"><div class="wrap">
+      <div class="section-kicker">Explorer les solutions</div><h2 class="section-heading">Comparer avant de choisir</h2><p class="section-intro">Voici quelques éditeurs à examiner selon vos besoins. Leur présence ici ne constitue pas une certification : vérifiez toujours leur statut sur la liste officielle des plateformes agréées et comparez les fonctionnalités, les tarifs et les conditions.</p>
+      <div class="partners-grid">
+        <article class="partner-card"><div class="partner-logo">T</div><h3>Tiime</h3><p>À étudier si vous recherchez une solution de facturation et de gestion pensée pour les indépendants et petites structures.</p><a href="#" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
+        <article class="partner-card"><div class="partner-logo">i</div><h3>Indy</h3><p>À comparer pour les indépendants qui souhaitent regrouper facturation et gestion administrative.</p><a href="#" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
+        <article class="partner-card"><div class="partner-logo">Q</div><h3>Qonto</h3><p>À examiner si vous cherchez à associer compte professionnel, paiements et outils de gestion.</p><a href="#" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
+        <article class="partner-card"><div class="partner-logo">P</div><h3>Pennylane</h3><p>À comparer pour une gestion financière et comptable plus centralisée, notamment avec un expert-comptable.</p><a href="#" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
+      </div><p class="affiliate-note">Certains liens pourront être des liens affiliés et générer une commission, sans coût supplémentaire pour vous. Aucun lien commercial n'est activé pour le moment.</p>
+    </div></section>
+
+    <section class="content" id="faq"><div class="wrap">
+      <div class="section-kicker">Questions fréquentes</div><h2 class="section-heading">Ce qu'il faut savoir</h2>
+      <div class="faq-grid">
+        <details class="faq-item"><summary>Je suis micro-entrepreneur : suis-je concerné ?</summary><p>Oui. La micro-entreprise est concernée par l'obligation de réception depuis le 1er septembre 2026 et par l'obligation d'émission B2B au plus tard le 1er septembre 2027. La franchise en base de TVA ne suffit pas à écarter la réforme.</p></details>
+        <details class="faq-item"><summary>Je travaille uniquement avec des particuliers : que dois-je faire ?</summary><p>Vous devez toujours pouvoir recevoir les factures électroniques de vos fournisseurs. Vos ventes aux particuliers ne relèvent généralement pas de l'e-invoicing B2B, mais peuvent relever de l'e-reporting. Les règles dépendent de la nature et du lieu des opérations.</p></details>
+        <details class="faq-item"><summary>Un PDF envoyé par e-mail est-il une facture électronique conforme ?</summary><p>Un simple PDF envoyé par e-mail ne répond pas, à lui seul, aux exigences du dispositif de facturation électronique. La facture doit respecter les formats et circuits prévus par la réforme.</p></details>
+        <details class="faq-item"><summary>Dois-je changer de logiciel de facturation ?</summary><p>Pas nécessairement. Votre logiciel actuel peut rester utilisable s'il est compatible et peut s'interfacer avec une plateforme agréée. Vérifiez ce point auprès de l'éditeur.</p></details>
+        <details class="faq-item"><summary>Qu'est-ce qu'une plateforme agréée ?</summary><p>C'est un opérateur immatriculé par l'administration fiscale pour assurer les échanges de factures électroniques et la transmission des données prévues par la réforme. La liste officielle peut évoluer : consultez-la avant de choisir.</p></details>
+        <details class="faq-item"><summary>Le diagnostic garantit-il ma conformité ?</summary><p>Non. Il fournit un repère général à partir de vos réponses. Les obligations exactes peuvent dépendre de votre activité, de vos opérations, de votre taille juridique et de situations particulières. En cas de doute, rapprochez-vous de votre expert-comptable ou de l'administration.</p></details>
+      </div>
+    </div></section>
+    <section class="wrap" style="padding:0 0 76px"><div class="bottom-cta"><div><h2>Prêt à faire le point ?</h2><p>Quelques réponses pour clarifier vos prochaines étapes.</p></div><a class="btn" href="#diagnostic">Lancer mon diagnostic <span aria-hidden="true">→</span></a></div></section>
+  </main>
+  <footer><div class="wrap"><div class="footer-top"><div><div class="footer-brand">Verif<span>Facture</span></div><p>Un outil indépendant d'information et d'orientation sur la facturation électronique en France.</p></div><div class="footer-links"><a href="#diagnostic">Diagnostic</a><a href="#calendrier">Calendrier</a><a href="#partenaires">Solutions</a><a href="#faq">FAQ</a><a href="https://www.impots.gouv.fr/" target="_blank" rel="noopener noreferrer">impots.gouv.fr ↗</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> VerifFacture · Design & édition : recordprod</span><span>Information générale, non contractuelle. Ne constitue pas un conseil juridique, fiscal ou comptable.</span></div></div></footer>
+  <script>
+    // Liens affiliés centralisés : remplacer les chaînes vides par vos URL validées.
+    const affiliateLinks = { tiime: "", indy: "", qonto: "", pennylane: "" };
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const form = document.getElementById("diagnosticForm");
+    const results = document.getElementById("results");
+    const tasks = document.getElementById("resultTasks");
+
+    function addTask(text) {
+      const li = document.createElement("li");
+      const input = document.createElement("input");
+      const id = "action-" + (tasks.children.length + 1);
+      input.type = "checkbox"; input.id = id;
+      const label = document.createElement("label");
+      label.htmlFor = id; label.textContent = text;
+      li.append(input, label); tasks.append(li);
+    }
+    function updateCompletion() {
+      const all = [...results.querySelectorAll('input[type="checkbox"]')];
+      const checked = all.filter(x => x.checked).length;
+      document.getElementById("completion").textContent = checked + " action(s) cochée(s) sur " + all.length;
+    }
+    results.addEventListener("change", updateCompletion);
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault();
+      const size = document.getElementById("taille").value;
+      const clients = document.getElementById("clients").value;
+      const tva = document.getElementById("tva").value;
+      const volume = document.getElementById("volume").value;
+      const formType = document.getElementById("forme").value;
+      const isMicroPme = size === "micro" || size === "pme";
+      const isLarge = size === "eti" || size === "ge";
+      const emissionDate = isLarge ? "Depuis le 1er septembre 2026" : "1er septembre 2027";
+      document.getElementById("emissionDate").textContent = size === "unknown" ? "À confirmer selon votre taille" : emissionDate;
+      document.getElementById("emissionText").textContent = isLarge
+        ? "Les grandes entreprises et ETI sont soumises à l'obligation d'émission depuis le 1er septembre 2026."
+        : size === "unknown"
+          ? "Les micro-entreprises et PME ont une échéance au 1er septembre 2027 ; les grandes entreprises et ETI depuis le 1er septembre 2026. Vérifiez votre catégorie."
+          : "Les micro-entreprises et PME doivent émettre leurs factures B2B électroniques au plus tard à cette date.";
+      document.getElementById("resultTitle").textContent = isLarge ? "Votre entreprise est déjà dans la phase d'émission" : "Vous avez une échéance à préparer";
+      document.getElementById("resultIntro").textContent = isLarge
+        ? "Selon la catégorie sélectionnée, votre entreprise relève du calendrier d'émission entré en vigueur en septembre 2026. Vérifiez aussi vos obligations d'e-reporting."
+        : size === "unknown"
+          ? "La date d'émission dépend de la taille de votre entreprise. La réception concerne déjà toutes les entreprises depuis septembre 2026."
+          : "Votre entreprise doit déjà être en mesure de recevoir les factures électroniques. L'émission B2B devient obligatoire au plus tard le 1er septembre 2027.";
+      let notice = "La franchise en base de TVA ne dispense pas automatiquement de la réforme. Les entreprises concernées doivent pouvoir recevoir les factures électroniques, même si elles ne facturent pas la TVA.";
+      if (clients === "b2c") notice += " Vos ventes aux particuliers ne relèvent généralement pas de l'e-invoicing B2B, mais elles peuvent relever de l'e-reporting.";
+      else if (clients === "mixte") notice += " Votre activité mixte peut combiner e-invoicing pour les ventes B2B et e-reporting pour les ventes B2C.";
+      else if (clients === "public") notice += " Les factures adressées au secteur public relèvent de règles spécifiques déjà applicables : vérifiez le circuit Chorus Pro.";
+      else notice += " Vos ventes B2B à des professionnels établis en France assujettis à la TVA sont au cœur de l'obligation d'e-invoicing.";
+      if (tva === "unknown") notice += " Votre régime de TVA est à confirmer pour affiner l'analyse.";
+      document.getElementById("resultNotice").textContent = notice;
+
+      tasks.innerHTML = "";
+      addTask("Confirmer la catégorie de taille de votre entreprise (micro, PME, ETI ou grande entreprise) à partir des critères officiels.");
+      addTask("Sélectionner une plateforme agréée pour assurer la réception des factures électroniques.");
+      if (isLarge) addTask("Vérifier que votre organisation émet bien les factures B2B via le dispositif prévu depuis le 1er septembre 2026.");
+      else addTask("Préparer l'émission des factures B2B électroniques pour le 1er septembre 2027 (si vous êtes micro-entreprise ou PME).");
+      if (clients === "b2c" || clients === "mixte") addTask("Vérifier avec votre éditeur comment les données de ventes B2C et les données de paiement sont transmises au titre de l'e-reporting.");
+      if (clients === "public") addTask("Vérifier vos procédures de facturation vers les entités publiques et l'utilisation de Chorus Pro.");
+      if (volume === "high") addTask("Vérifier la capacité de votre solution à traiter vos volumes et à s'intégrer à vos outils de gestion.");
+      if (formType === "micro" && size !== "micro") addTask("Vérifier que la catégorie de taille sélectionnée correspond bien à votre situation réelle : la forme juridique seule ne détermine pas toujours la catégorie.");
+      addTask("Vérifier les nouvelles mentions obligatoires et mettre à jour vos modèles de factures.");
+      results.style.display = "block";
+      updateCompletion();
+      results.scrollIntoView({behavior:"smooth",block:"start"});
+    });
+  </script>
+</body>
+</html>
