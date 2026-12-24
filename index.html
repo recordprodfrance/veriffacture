@@ -94,16 +94,26 @@
     <section class="content" id="calendrier" style="background:#fff"><div class="wrap">
       <div class="section-kicker">Les grandes échéances</div><h2 class="section-heading">Deux dates à retenir</h2><p class="section-intro">Le calendrier officiel distingue l'obligation de réception de celle d'émission. Pour les micro-entreprises et les PME, ces deux obligations ne commencent pas à la même date.</p>
       <div class="timeline"><article class="timeline-card"><span class="tag">Toutes les entreprises</span><div class="timeline-date">1er septembre 2026</div><h3>Être en mesure de recevoir</h3><p>Toutes les entreprises doivent pouvoir recevoir les factures électroniques de leurs fournisseurs par l'intermédiaire d'une plateforme agréée.</p></article><article class="timeline-card"><span class="tag">Micro-entreprises et PME</span><div class="timeline-date">1er septembre 2027</div><h3>Émettre les factures B2B électroniques</h3><p>Les micro-entreprises et PME doivent être en capacité d'émettre leurs factures électroniques à destination des professionnels établis en France.</p></article></div>
+
+      <div class="section-kicker" style="margin-top:42px">À contrôler sur vos modèles de facture</div>
+      <h2 class="section-heading" style="font-size:1.75rem">Quatre nouvelles mentions à vérifier</h2>
+      <p class="section-intro">La réforme prévoit notamment des informations supplémentaires à faire figurer sur les factures concernées. Vérifiez leur application à votre situation et à vos opérations.</p>
+      <div class="timeline">
+        <article class="timeline-card"><span class="tag">Mention 01</span><h3>Numéro SIREN du client</h3><p>Pour les factures adressées à un professionnel établi en France, selon les règles applicables.</p></article>
+        <article class="timeline-card"><span class="tag">Mention 02</span><h3>Adresse de livraison</h3><p>À distinguer de l'adresse de facturation lorsqu'elle est différente, dans les cas concernés.</p></article>
+        <article class="timeline-card"><span class="tag">Mention 03</span><h3>Nature de l'opération</h3><p>Préciser s'il s'agit d'une livraison de biens, d'une prestation de services ou d'une opération mixte.</p></article>
+        <article class="timeline-card"><span class="tag">Mention 04</span><h3>Option TVA sur les débits</h3><p>À indiquer lorsque le fournisseur a opté pour le paiement de la TVA d'après les débits.</p></article>
+      </div>
       <div class="notice" style="margin-top:18px">Les grandes entreprises et ETI ont une échéance d'émission au 1er septembre 2026. Les obligations d'e-reporting suivent également un calendrier progressif. Les opérations avec les particuliers, les opérations internationales et certains flux spécifiques obéissent à des règles distinctes.</div>
     </div></section>
 
     <section class="content partners" id="partenaires"><div class="wrap">
       <div class="section-kicker">Explorer les solutions</div><h2 class="section-heading">Comparer avant de choisir</h2><p class="section-intro">Voici quelques éditeurs à examiner selon vos besoins. Leur présence ici ne constitue pas une certification : vérifiez toujours leur statut sur la liste officielle des plateformes agréées et comparez les fonctionnalités, les tarifs et les conditions.</p>
       <div class="partners-grid">
-        <article class="partner-card"><div class="partner-logo">T</div><h3>Tiime</h3><p>À étudier si vous recherchez une solution de facturation et de gestion pensée pour les indépendants et petites structures.</p><a href="#" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
-        <article class="partner-card"><div class="partner-logo">i</div><h3>Indy</h3><p>À comparer pour les indépendants qui souhaitent regrouper facturation et gestion administrative.</p><a href="#" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
-        <article class="partner-card"><div class="partner-logo">Q</div><h3>Qonto</h3><p>À examiner si vous cherchez à associer compte professionnel, paiements et outils de gestion.</p><a href="#" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
-        <article class="partner-card"><div class="partner-logo">P</div><h3>Pennylane</h3><p>À comparer pour une gestion financière et comptable plus centralisée, notamment avec un expert-comptable.</p><a href="#" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
+        <article class="partner-card"><div class="partner-logo">T</div><h3>Tiime</h3><p>À étudier si vous recherchez une solution de facturation et de gestion pensée pour les indépendants et petites structures.</p><a href="#" data-affiliate="tiime" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
+        <article class="partner-card"><div class="partner-logo">i</div><h3>Indy</h3><p>À comparer pour les indépendants qui souhaitent regrouper facturation et gestion administrative.</p><a href="#" data-affiliate="indy" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
+        <article class="partner-card"><div class="partner-logo">Q</div><h3>Qonto</h3><p>À examiner si vous cherchez à associer compte professionnel, paiements et outils de gestion.</p><a href="#" data-affiliate="qonto" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
+        <article class="partner-card"><div class="partner-logo">P</div><h3>Pennylane</h3><p>À comparer pour une gestion financière et comptable plus centralisée, notamment avec un expert-comptable.</p><a href="#" data-affiliate="pennylane" aria-disabled="true" tabindex="-1">Lien partenaire à ajouter</a></article>
       </div><p class="affiliate-note">Certains liens pourront être des liens affiliés et générer une commission, sans coût supplémentaire pour vous. Aucun lien commercial n'est activé pour le moment.</p>
     </div></section>
 
@@ -125,6 +135,23 @@
     // Liens affiliés centralisés : remplacer les chaînes vides par vos URL validées.
     const affiliateLinks = { tiime: "", indy: "", qonto: "", pennylane: "" };
     document.getElementById("year").textContent = new Date().getFullYear();
+    document.querySelectorAll("[data-affiliate]").forEach(link => {
+      const key = link.dataset.affiliate;
+      const url = affiliateLinks[key];
+      if (url && /^https?:\\/\\//i.test(url)) {
+        link.href = url;
+        link.target = "_blank";
+        link.rel = "sponsored noopener noreferrer";
+        link.removeAttribute("aria-disabled");
+        link.removeAttribute("tabindex");
+        link.textContent = "Découvrir " + key.charAt(0).toUpperCase() + key.slice(1);
+      } else {
+        link.removeAttribute("href");
+        link.setAttribute("aria-disabled", "true");
+        link.setAttribute("tabindex", "-1");
+      }
+    });
+
 
     const form = document.getElementById("diagnosticForm");
     const results = document.getElementById("results");
