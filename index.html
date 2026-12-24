@@ -138,7 +138,7 @@
     document.querySelectorAll("[data-affiliate]").forEach(link => {
       const key = link.dataset.affiliate;
       const url = affiliateLinks[key];
-      if (url && /^https?:\\/\\//i.test(url)) {
+      if (url && (url.startsWith("https://") || url.startsWith("http://"))) {
         link.href = url;
         link.target = "_blank";
         link.rel = "sponsored noopener noreferrer";
